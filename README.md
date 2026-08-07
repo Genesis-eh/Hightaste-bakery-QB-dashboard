@@ -59,4 +59,4 @@ https://developer.intuit.com/
 
 ## Motivation
 
-Built by [Genesis Enemuoh](https://github.com/Genesis-eh) to solve a real operational gap at her family's bakery business, High Taste Bakery.
+Built by [Genesis Enemuoh](https://github.com/Genesis-eh) to solve a real operational gap at my family's bakery business, High Taste Bakery.
