@@ -1,0 +1,19 @@
+{
+  "name": "hightaste-bakery-qb",
+  "version": "1.0.0",
+  "description": "Multi-branch QuickBooks Online aggregation dashboard for High Taste Bakery.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["quickbooks-api", "oauth2", "multi-branch", "dashboard"],
+  "author": "Genesis Enemuoh",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "node-quickbooks": "^2.0.50",
+    "sqlite3": "^6.0.1"
+  }
+}
